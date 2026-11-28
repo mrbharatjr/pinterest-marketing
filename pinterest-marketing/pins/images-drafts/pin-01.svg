@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800">
+  <rect width="600" height="800" fill="#F0F4F0"/>
+  <rect x="0" y="0" width="600" height="12" fill="#7A9E7E"/>
+  <image href="../../../product-01-meal-planner/previews/weekly-meal-planner.png" x="30" y="190" width="540" height="400" preserveAspectRatio="xMidYMid meet"/>
+  <text x="300" y="150" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="68" font-weight="bold" fill="#33383A"><tspan x="300" dy="0">Plan your whole week in 10</tspan><tspan x="300" dy="32">minutes</tspan></text>
+  <text x="300" y="735" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#6B726E">Meal Prep + Grocery Planner Bundle · 0</text>
+  <text x="300" y="770" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#7A9E7E">[GUMROAD_URL]</text>
+</svg>
